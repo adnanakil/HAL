@@ -1,0 +1,11 @@
+{
+  "name": "hal-chat-website",
+  "version": "1.0.0",
+  "description": "Hal Chat landing page and legal documents",
+  "scripts": {
+    "start": "npx serve . -l $PORT"
+  },
+  "dependencies": {
+    "serve": "^14.2.0"
+  }
+}

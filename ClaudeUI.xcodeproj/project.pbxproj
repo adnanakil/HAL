@@ -1,0 +1,524 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		4D89C21B2E2C683500017D90 /* TerminalView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4D89C21A2E2C683500017D90 /* TerminalView.swift */; };
+		4D89C21D2E307B2400017D90 /* TerminalBuffer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4D89C21C2E307B2400017D90 /* TerminalBuffer.swift */; };
+		4D89C2202E30800C00017D90 /* SwiftTerm in Frameworks */ = {isa = PBXBuildFile; productRef = 4D89C21F2E30800C00017D90 /* SwiftTerm */; };
+		4DCAB18C2E3095DB005F0CE0 /* ImprovedTerminalView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4DCAB18B2E3095DB005F0CE0 /* ImprovedTerminalView.swift */; };
+		B4E7A2912C4A1B3900123456 /* ClaudeUIApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = B4E7A2902C4A1B3900123456 /* ClaudeUIApp.swift */; };
+		B4E7A2932C4A1B3900123456 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B4E7A2922C4A1B3900123456 /* ContentView.swift */; };
+		B4E7A2952C4A1B3A00123456 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = B4E7A2942C4A1B3A00123456 /* Assets.xcassets */; };
+		B4E7A2A02C4A1B3900123456 /* Models.swift in Sources */ = {isa = PBXBuildFile; fileRef = B4E7A29F2C4A1B3900123456 /* Models.swift */; };
+		B4E7A2A22C4A1B3900123456 /* ClaudeSessionManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = B4E7A2A12C4A1B3900123456 /* ClaudeSessionManager.swift */; };
+		B4E7A2A42C4A1B3900123456 /* ChatManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = B4E7A2A32C4A1B3900123456 /* ChatManager.swift */; };
+		B4E7A2A62C4A1B3900123456 /* ClaudeProcess.swift in Sources */ = {isa = PBXBuildFile; fileRef = B4E7A2A52C4A1B3900123456 /* ClaudeProcess.swift */; };
+		B4E7A2A82C4A1B3900123456 /* NotificationManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = B4E7A2A72C4A1B3900123456 /* NotificationManager.swift */; };
+		B4E7A2AA2C4A1B3900123456 /* TerminalProcess.swift in Sources */ = {isa = PBXBuildFile; fileRef = B4E7A2A92C4A1B3900123456 /* TerminalProcess.swift */; };
+		/* Old planning files removed - using new Agent architecture */
+		CF01010B2E4C000100000006 /* ClaudeAgent.swift in Sources */ = {isa = PBXBuildFile; fileRef = CF01010A2E4C000100000006 /* ClaudeAgent.swift */; };
+		CF01010D2E4C000100000007 /* AgentChatView.swift in Sources */ = {isa = PBXBuildFile; fileRef = CF01010C2E4C000100000007 /* AgentChatView.swift */; };
+		CF01010F2E4C000100000008 /* AgentTypes.swift in Sources */ = {isa = PBXBuildFile; fileRef = CF01010E2E4C000100000008 /* AgentTypes.swift */; };
+		CF0101112E4C000100000009 /* Agent.swift in Sources */ = {isa = PBXBuildFile; fileRef = CF0101102E4C000100000009 /* Agent.swift */; };
+		CF0101132E4C00010000000A /* PlanManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = CF0101122E4C00010000000A /* PlanManager.swift */; };
+		CF0101152E4C00010000000B /* MemoryManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = CF0101142E4C00010000000B /* MemoryManager.swift */; };
+		CF0101172E4C00010000000C /* ToolRegistry.swift in Sources */ = {isa = PBXBuildFile; fileRef = CF0101162E4C00010000000C /* ToolRegistry.swift */; };
+		CF0101192E4C00010000000D /* SkillLoader.swift in Sources */ = {isa = PBXBuildFile; fileRef = CF0101182E4C00010000000D /* SkillLoader.swift */; };
+		CF0101202E4C000100000014 /* ContextCompactor.swift in Sources */ = {isa = PBXBuildFile; fileRef = CF01011B2E4C00010000000F /* ContextCompactor.swift */; };
+		CF0101212E4C000100000015 /* SessionPersistence.swift in Sources */ = {isa = PBXBuildFile; fileRef = CF01011C2E4C000100000010 /* SessionPersistence.swift */; };
+		CF0101222E4C000100000016 /* ProcessManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = CF01011D2E4C000100000011 /* ProcessManager.swift */; };
+		CF0101232E4C000100000017 /* Scheduler.swift in Sources */ = {isa = PBXBuildFile; fileRef = CF01011E2E4C000100000012 /* Scheduler.swift */; };
+		CF0101242E4C000100000018 /* SubagentRegistry.swift in Sources */ = {isa = PBXBuildFile; fileRef = CF01011F2E4C000100000013 /* SubagentRegistry.swift */; };
+		CF0101252E4C000100000019 /* PendingStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = CF0101262E4C000100000020 /* PendingStore.swift */; };
+		4720828DDB5347709DCDFB45 /* A2AProtocol.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4D31AE33F446660C9E93092D /* A2AProtocol.swift */; };
+		A5DB43FD6E7DD4BB33B9112F /* A2AServer.swift in Sources */ = {isa = PBXBuildFile; fileRef = EAD72474A8A2DF2D93B55659 /* A2AServer.swift */; };
+		E660C0B14FF06163EC5B08E3 /* A2AClient.swift in Sources */ = {isa = PBXBuildFile; fileRef = 11827D7993923BC1D20690B3 /* A2AClient.swift */; };
+		F40F92E593827946C9D0F2A9 /* A2AAgentRegistry.swift in Sources */ = {isa = PBXBuildFile; fileRef = 828C4BED2FA8719281798ED8 /* A2AAgentRegistry.swift */; };
+		A6D6EE3D9C5591EC02C2A7EB /* A2AOrchestrator.swift in Sources */ = {isa = PBXBuildFile; fileRef = 363C9F92102B19B7A65BF8C7 /* A2AOrchestrator.swift */; };
+		F449AB02E8819E04392A4034 /* A2AToolIntegration.swift in Sources */ = {isa = PBXBuildFile; fileRef = 118B7ABF2448588ED039C52E /* A2AToolIntegration.swift */; };
+		C7C959CFC47D90331718C6B1 /* TextingAgent.swift in Sources */ = {isa = PBXBuildFile; fileRef = A5AC72FBCC2B8E5BD9F34187 /* TextingAgent.swift */; };
+		1FBD52984D977BC2DC8AA44C /* BrowserAgent.swift in Sources */ = {isa = PBXBuildFile; fileRef = BA5601828CC188513A30E4C0 /* BrowserAgent.swift */; };
+		D8434B3DC4874F43BD00B3C3 /* EmailAgent.swift in Sources */ = {isa = PBXBuildFile; fileRef = FCF181BCCA99E5206F5A4054 /* EmailAgent.swift */; };
+		111793C4383EBC664E37530B /* CalendarAgent.swift in Sources */ = {isa = PBXBuildFile; fileRef = FADCFFE14536ECD8F6A615B8 /* CalendarAgent.swift */; };
+		EEC722CC7CA036ECA17DCCD4 /* ShellAgent.swift in Sources */ = {isa = PBXBuildFile; fileRef = BD23F9A439F8AD0844B2C415 /* ShellAgent.swift */; };
+		4376FDC44B6BEC20CC9CFBBE /* FileAgent.swift in Sources */ = {isa = PBXBuildFile; fileRef = 81387AA5D6B0995E00986A13 /* FileAgent.swift */; };
+		9C47EFE7F144B09F3776BFE4 /* BrainstormAgent.swift in Sources */ = {isa = PBXBuildFile; fileRef = 779C01DAD74477E09E62C4C7 /* BrainstormAgent.swift */; };
+		7A3E92D1B8C5F40E1D6A83F2 /* ClaudeCodeAgent.swift in Sources */ = {isa = PBXBuildFile; fileRef = E41F07C6A92D83B5F0E7214D /* ClaudeCodeAgent.swift */; };
+		EF8646A18EFFD3D3F7A27240 /* CreateAgent.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5B5614CEFC25B9ABD499066A /* CreateAgent.swift */; };
+		EB2B38B8588E6D0B8F81D0AE /* LLMSpecializedAgent.swift in Sources */ = {isa = PBXBuildFile; fileRef = 131B45E3875099D94106DAA3 /* LLMSpecializedAgent.swift */; };
+		CF0101282E4C000100000022 /* WDAMessageBridge.swift in Sources */ = {isa = PBXBuildFile; fileRef = CF0101272E4C000100000021 /* WDAMessageBridge.swift */; };
+		DA01010A2E590001000000A1 /* CustomAgentStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = DA01010B2E590001000000A2 /* CustomAgentStore.swift */; };
+		DA01010C2E590001000000A3 /* DynamicAgent.swift in Sources */ = {isa = PBXBuildFile; fileRef = DA01010D2E590001000000A4 /* DynamicAgent.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		4D89C21A2E2C683500017D90 /* TerminalView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TerminalView.swift; sourceTree = "<group>"; };
+		4D89C21C2E307B2400017D90 /* TerminalBuffer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TerminalBuffer.swift; sourceTree = "<group>"; };
+		4DCAB18B2E3095DB005F0CE0 /* ImprovedTerminalView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ImprovedTerminalView.swift; sourceTree = "<group>"; };
+		B4E7A28D2C4A1B3900123456 /* ClaudeUI.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = ClaudeUI.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		B4E7A2902C4A1B3900123456 /* ClaudeUIApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ClaudeUIApp.swift; sourceTree = "<group>"; };
+		B4E7A2922C4A1B3900123456 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		B4E7A2942C4A1B3A00123456 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		B4E7A2992C4A1B3A00123456 /* ClaudeUI.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = ClaudeUI.entitlements; sourceTree = "<group>"; };
+		B4E7A29F2C4A1B3900123456 /* Models.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Models.swift; sourceTree = "<group>"; };
+		B4E7A2A12C4A1B3900123456 /* ClaudeSessionManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ClaudeSessionManager.swift; sourceTree = "<group>"; };
+		B4E7A2A32C4A1B3900123456 /* ChatManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ChatManager.swift; sourceTree = "<group>"; };
+		B4E7A2A52C4A1B3900123456 /* ClaudeProcess.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ClaudeProcess.swift; sourceTree = "<group>"; };
+		B4E7A2A72C4A1B3900123456 /* NotificationManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NotificationManager.swift; sourceTree = "<group>"; };
+		B4E7A2A92C4A1B3900123456 /* TerminalProcess.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TerminalProcess.swift; sourceTree = "<group>"; };
+		CF0101002E4C000100000001 /* PlanModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PlanModels.swift; sourceTree = "<group>"; };
+		CF0101022E4C000100000002 /* OutputParser.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OutputParser.swift; sourceTree = "<group>"; };
+		CF0101042E4C000100000003 /* ExecutionStateManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ExecutionStateManager.swift; sourceTree = "<group>"; };
+		CF0101062E4C000100000004 /* PlanView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PlanView.swift; sourceTree = "<group>"; };
+		CF0101082E4C000100000005 /* ProgressPanel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProgressPanel.swift; sourceTree = "<group>"; };
+		CF01010A2E4C000100000006 /* ClaudeAgent.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ClaudeAgent.swift; sourceTree = "<group>"; };
+		CF01010C2E4C000100000007 /* AgentChatView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AgentChatView.swift; sourceTree = "<group>"; };
+		CF01010E2E4C000100000008 /* AgentTypes.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AgentTypes.swift; sourceTree = "<group>"; };
+		CF0101102E4C000100000009 /* Agent.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Agent.swift; sourceTree = "<group>"; };
+		CF0101122E4C00010000000A /* PlanManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PlanManager.swift; sourceTree = "<group>"; };
+		CF0101142E4C00010000000B /* MemoryManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MemoryManager.swift; sourceTree = "<group>"; };
+		CF0101162E4C00010000000C /* ToolRegistry.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ToolRegistry.swift; sourceTree = "<group>"; };
+		CF0101182E4C00010000000D /* SkillLoader.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SkillLoader.swift; sourceTree = "<group>"; };
+		CF01011B2E4C00010000000F /* ContextCompactor.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContextCompactor.swift; sourceTree = "<group>"; };
+		CF01011C2E4C000100000010 /* SessionPersistence.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SessionPersistence.swift; sourceTree = "<group>"; };
+		CF01011D2E4C000100000011 /* ProcessManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProcessManager.swift; sourceTree = "<group>"; };
+		CF01011E2E4C000100000012 /* Scheduler.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Scheduler.swift; sourceTree = "<group>"; };
+		CF01011F2E4C000100000013 /* SubagentRegistry.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SubagentRegistry.swift; sourceTree = "<group>"; };
+		CF0101262E4C000100000020 /* PendingStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PendingStore.swift; sourceTree = "<group>"; };
+		4D31AE33F446660C9E93092D /* A2AProtocol.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "ClaudeUI/A2A/A2AProtocol.swift"; sourceTree = "<group>"; };
+		EAD72474A8A2DF2D93B55659 /* A2AServer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "ClaudeUI/A2A/A2AServer.swift"; sourceTree = "<group>"; };
+		11827D7993923BC1D20690B3 /* A2AClient.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "ClaudeUI/A2A/A2AClient.swift"; sourceTree = "<group>"; };
+		828C4BED2FA8719281798ED8 /* A2AAgentRegistry.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "ClaudeUI/A2A/A2AAgentRegistry.swift"; sourceTree = "<group>"; };
+		363C9F92102B19B7A65BF8C7 /* A2AOrchestrator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "ClaudeUI/A2A/A2AOrchestrator.swift"; sourceTree = "<group>"; };
+		118B7ABF2448588ED039C52E /* A2AToolIntegration.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "ClaudeUI/A2A/A2AToolIntegration.swift"; sourceTree = "<group>"; };
+		A5AC72FBCC2B8E5BD9F34187 /* TextingAgent.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "ClaudeUI/A2A/Agents/TextingAgent.swift"; sourceTree = "<group>"; };
+		BA5601828CC188513A30E4C0 /* BrowserAgent.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "ClaudeUI/A2A/Agents/BrowserAgent.swift"; sourceTree = "<group>"; };
+		FCF181BCCA99E5206F5A4054 /* EmailAgent.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "ClaudeUI/A2A/Agents/EmailAgent.swift"; sourceTree = "<group>"; };
+		FADCFFE14536ECD8F6A615B8 /* CalendarAgent.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "ClaudeUI/A2A/Agents/CalendarAgent.swift"; sourceTree = "<group>"; };
+		BD23F9A439F8AD0844B2C415 /* ShellAgent.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "ClaudeUI/A2A/Agents/ShellAgent.swift"; sourceTree = "<group>"; };
+		81387AA5D6B0995E00986A13 /* FileAgent.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "ClaudeUI/A2A/Agents/FileAgent.swift"; sourceTree = "<group>"; };
+		779C01DAD74477E09E62C4C7 /* BrainstormAgent.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "ClaudeUI/A2A/Agents/BrainstormAgent.swift"; sourceTree = "<group>"; };
+		E41F07C6A92D83B5F0E7214D /* ClaudeCodeAgent.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "ClaudeUI/A2A/Agents/ClaudeCodeAgent.swift"; sourceTree = "<group>"; };
+		5B5614CEFC25B9ABD499066A /* CreateAgent.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "ClaudeUI/A2A/Agents/CreateAgent.swift"; sourceTree = "<group>"; };
+		131B45E3875099D94106DAA3 /* LLMSpecializedAgent.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "ClaudeUI/A2A/Agents/LLMSpecializedAgent.swift"; sourceTree = "<group>"; };
+		CF0101272E4C000100000021 /* WDAMessageBridge.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WDAMessageBridge.swift; sourceTree = "<group>"; };
+		DA01010B2E590001000000A2 /* CustomAgentStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "ClaudeUI/A2A/CustomAgentStore.swift"; sourceTree = "<group>"; };
+		DA01010D2E590001000000A4 /* DynamicAgent.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "ClaudeUI/A2A/Agents/DynamicAgent.swift"; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		B4E7A28A2C4A1B3900123456 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				4D89C2202E30800C00017D90 /* SwiftTerm in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		B4E7A2842C4A1B3900123456 = {
+			isa = PBXGroup;
+			children = (
+				B4E7A28F2C4A1B3900123456 /* ClaudeUI */,
+				B4E7A28E2C4A1B3900123456 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		B4E7A28E2C4A1B3900123456 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				B4E7A28D2C4A1B3900123456 /* ClaudeUI.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		CF01011A2E4C00010000000E /* Agent */ = {
+			isa = PBXGroup;
+			children = (
+				CF01010E2E4C000100000008 /* AgentTypes.swift */,
+				CF0101102E4C000100000009 /* Agent.swift */,
+				CF0101122E4C00010000000A /* PlanManager.swift */,
+				CF0101142E4C00010000000B /* MemoryManager.swift */,
+				CF0101162E4C00010000000C /* ToolRegistry.swift */,
+				CF0101182E4C00010000000D /* SkillLoader.swift */,
+				CF01011B2E4C00010000000F /* ContextCompactor.swift */,
+				CF01011C2E4C000100000010 /* SessionPersistence.swift */,
+				CF01011D2E4C000100000011 /* ProcessManager.swift */,
+				CF01011E2E4C000100000012 /* Scheduler.swift */,
+				CF01011F2E4C000100000013 /* SubagentRegistry.swift */,
+				CF0101262E4C000100000020 /* PendingStore.swift */,
+				CF0101272E4C000100000021 /* WDAMessageBridge.swift */,
+			);
+			path = Agent;
+			sourceTree = "<group>";
+		};
+		B4E7A28F2C4A1B3900123456 /* ClaudeUI */ = {
+			isa = PBXGroup;
+			children = (
+				CF01011A2E4C00010000000E /* Agent */,
+				4DCAB18B2E3095DB005F0CE0 /* ImprovedTerminalView.swift */,
+				4D89C21C2E307B2400017D90 /* TerminalBuffer.swift */,
+				4D89C21A2E2C683500017D90 /* TerminalView.swift */,
+				B4E7A2902C4A1B3900123456 /* ClaudeUIApp.swift */,
+				B4E7A2922C4A1B3900123456 /* ContentView.swift */,
+				B4E7A29F2C4A1B3900123456 /* Models.swift */,
+				B4E7A2A12C4A1B3900123456 /* ClaudeSessionManager.swift */,
+				B4E7A2A32C4A1B3900123456 /* ChatManager.swift */,
+				B4E7A2A52C4A1B3900123456 /* ClaudeProcess.swift */,
+				B4E7A2A92C4A1B3900123456 /* TerminalProcess.swift */,
+				B4E7A2A72C4A1B3900123456 /* NotificationManager.swift */,
+				CF0101002E4C000100000001 /* PlanModels.swift */,
+				CF0101022E4C000100000002 /* OutputParser.swift */,
+				CF0101042E4C000100000003 /* ExecutionStateManager.swift */,
+				CF0101062E4C000100000004 /* PlanView.swift */,
+				CF0101082E4C000100000005 /* ProgressPanel.swift */,
+				CF01010A2E4C000100000006 /* ClaudeAgent.swift */,
+				CF01010C2E4C000100000007 /* AgentChatView.swift */,
+				B4E7A2942C4A1B3A00123456 /* Assets.xcassets */,
+				B4E7A2992C4A1B3A00123456 /* ClaudeUI.entitlements */,
+			);
+			path = ClaudeUI;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		B4E7A28C2C4A1B3900123456 /* ClaudeUI */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = B4E7A29C2C4A1B3A00123456 /* Build configuration list for PBXNativeTarget "ClaudeUI" */;
+			buildPhases = (
+				B4E7A2892C4A1B3900123456 /* Sources */,
+				B4E7A28A2C4A1B3900123456 /* Frameworks */,
+				B4E7A28B2C4A1B3900123456 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = ClaudeUI;
+			productName = ClaudeUI;
+			productReference = B4E7A28D2C4A1B3900123456 /* ClaudeUI.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		B4E7A2852C4A1B3900123456 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1540;
+				LastUpgradeCheck = 1540;
+				TargetAttributes = {
+					B4E7A28C2C4A1B3900123456 = {
+						CreatedOnToolsVersion = 15.4.0;
+					};
+				};
+			};
+			buildConfigurationList = B4E7A2882C4A1B3900123456 /* Build configuration list for PBXProject "ClaudeUI" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = B4E7A2842C4A1B3900123456;
+			packageReferences = (
+				4D89C21E2E30800C00017D90 /* XCRemoteSwiftPackageReference "SwiftTerm" */,
+			);
+			productRefGroup = B4E7A28E2C4A1B3900123456 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				B4E7A28C2C4A1B3900123456 /* ClaudeUI */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		B4E7A28B2C4A1B3900123456 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B4E7A2952C4A1B3A00123456 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		B4E7A2892C4A1B3900123456 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				4720828DDB5347709DCDFB45 /* A2AProtocol.swift in Sources */,
+				A5DB43FD6E7DD4BB33B9112F /* A2AServer.swift in Sources */,
+				E660C0B14FF06163EC5B08E3 /* A2AClient.swift in Sources */,
+				F40F92E593827946C9D0F2A9 /* A2AAgentRegistry.swift in Sources */,
+				A6D6EE3D9C5591EC02C2A7EB /* A2AOrchestrator.swift in Sources */,
+				F449AB02E8819E04392A4034 /* A2AToolIntegration.swift in Sources */,
+				C7C959CFC47D90331718C6B1 /* TextingAgent.swift in Sources */,
+				1FBD52984D977BC2DC8AA44C /* BrowserAgent.swift in Sources */,
+				D8434B3DC4874F43BD00B3C3 /* EmailAgent.swift in Sources */,
+				111793C4383EBC664E37530B /* CalendarAgent.swift in Sources */,
+				EEC722CC7CA036ECA17DCCD4 /* ShellAgent.swift in Sources */,
+				4376FDC44B6BEC20CC9CFBBE /* FileAgent.swift in Sources */,
+				9C47EFE7F144B09F3776BFE4 /* BrainstormAgent.swift in Sources */,
+				7A3E92D1B8C5F40E1D6A83F2 /* ClaudeCodeAgent.swift in Sources */,
+				EF8646A18EFFD3D3F7A27240 /* CreateAgent.swift in Sources */,
+				EB2B38B8588E6D0B8F81D0AE /* LLMSpecializedAgent.swift in Sources */,
+				DA01010A2E590001000000A1 /* CustomAgentStore.swift in Sources */,
+				DA01010C2E590001000000A3 /* DynamicAgent.swift in Sources */,
+				B4E7A2932C4A1B3900123456 /* ContentView.swift in Sources */,
+				B4E7A2912C4A1B3900123456 /* ClaudeUIApp.swift in Sources */,
+				B4E7A2A02C4A1B3900123456 /* Models.swift in Sources */,
+				B4E7A2A22C4A1B3900123456 /* ClaudeSessionManager.swift in Sources */,
+				B4E7A2A42C4A1B3900123456 /* ChatManager.swift in Sources */,
+				B4E7A2A62C4A1B3900123456 /* ClaudeProcess.swift in Sources */,
+				B4E7A2AA2C4A1B3900123456 /* TerminalProcess.swift in Sources */,
+				4D89C21D2E307B2400017D90 /* TerminalBuffer.swift in Sources */,
+				4D89C21B2E2C683500017D90 /* TerminalView.swift in Sources */,
+				B4E7A2A82C4A1B3900123456 /* NotificationManager.swift in Sources */,
+				4DCAB18C2E3095DB005F0CE0 /* ImprovedTerminalView.swift in Sources */,
+				CF01010D2E4C000100000007 /* AgentChatView.swift in Sources */,
+				CF01010F2E4C000100000008 /* AgentTypes.swift in Sources */,
+				CF0101112E4C000100000009 /* Agent.swift in Sources */,
+				CF0101132E4C00010000000A /* PlanManager.swift in Sources */,
+				CF0101152E4C00010000000B /* MemoryManager.swift in Sources */,
+				CF0101172E4C00010000000C /* ToolRegistry.swift in Sources */,
+				CF0101192E4C00010000000D /* SkillLoader.swift in Sources */,
+				CF0101202E4C000100000014 /* ContextCompactor.swift in Sources */,
+				CF0101212E4C000100000015 /* SessionPersistence.swift in Sources */,
+				CF0101222E4C000100000016 /* ProcessManager.swift in Sources */,
+				CF0101232E4C000100000017 /* Scheduler.swift in Sources */,
+				CF0101242E4C000100000018 /* SubagentRegistry.swift in Sources */,
+				CF0101252E4C000100000019 /* PendingStore.swift in Sources */,
+				CF0101282E4C000100000022 /* WDAMessageBridge.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		B4E7A29A2C4A1B3A00123456 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = macosx;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		B4E7A29B2C4A1B3A00123456 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = macosx;
+				SWIFT_COMPILATION_MODE = wholemodule;
+			};
+			name = Release;
+		};
+		B4E7A29D2C4A1B3A00123456 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = ClaudeUI/ClaudeUI.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"ClaudeUI/Preview Content\"";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = HAL;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.ClaudeUI;
+				PRODUCT_NAME = HAL;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		B4E7A29E2C4A1B3A00123456 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = ClaudeUI/ClaudeUI.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"ClaudeUI/Preview Content\"";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = HAL;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.ClaudeUI;
+				PRODUCT_NAME = HAL;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		B4E7A2882C4A1B3900123456 /* Build configuration list for PBXProject "ClaudeUI" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				B4E7A29A2C4A1B3A00123456 /* Debug */,
+				B4E7A29B2C4A1B3A00123456 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		B4E7A29C2C4A1B3A00123456 /* Build configuration list for PBXNativeTarget "ClaudeUI" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				B4E7A29D2C4A1B3A00123456 /* Debug */,
+				B4E7A29E2C4A1B3A00123456 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		4D89C21E2E30800C00017D90 /* XCRemoteSwiftPackageReference "SwiftTerm" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/migueldeicaza/SwiftTerm";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 1.2.5;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		4D89C21F2E30800C00017D90 /* SwiftTerm */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 4D89C21E2E30800C00017D90 /* XCRemoteSwiftPackageReference "SwiftTerm" */;
+			productName = SwiftTerm;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = B4E7A2852C4A1B3900123456 /* Project object */;
+}

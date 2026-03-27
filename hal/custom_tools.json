@@ -1,0 +1,103 @@
+[
+  {
+    "id": "generate_image",
+    "name": "generate_image",
+    "description": "Generate an image from a text prompt using AI. The image is automatically sent to the user via iMessage.",
+    "parameters": {
+      "type": "object",
+      "properties": {
+        "prompt": {
+          "type": "string",
+          "description": "Detailed description of the image to generate"
+        }
+      },
+      "required": [
+        "prompt"
+      ]
+    },
+    "implementation": {
+      "type": "shell",
+      "command": "cd ~/.hal && python3 generate_image.py {prompt}",
+      "timeout": 60
+    },
+    "enabled": true
+  },
+  {
+    "id": "search_places",
+    "name": "search_places",
+    "description": "Search for nearby places using Google Places API. Returns places with name, address, rating, review count, price level, hours, and Google Maps link. Supports text search (e.g. 'best bars in Chelsea') and nearby search by type (e.g. 'restaurant,bar' near coordinates).",
+    "parameters": {
+      "type": "object",
+      "properties": {
+        "mode": {
+          "type": "string",
+          "enum": ["text", "nearby"],
+          "description": "text=search by query string (default), nearby=search by place type near lat/lng"
+        },
+        "query": {
+          "type": "string",
+          "description": "For text mode: search query (e.g. 'Italian restaurant Chelsea NYC'). For nearby mode: comma-separated place types (e.g. 'restaurant,bar,cafe')"
+        },
+        "lat": {
+          "type": "string",
+          "description": "Latitude for location bias (text) or center (nearby). Default: 40.7454 (Chelsea)"
+        },
+        "lng": {
+          "type": "string",
+          "description": "Longitude for location bias (text) or center (nearby). Default: -74.0002 (Chelsea)"
+        },
+        "radius": {
+          "type": "string",
+          "description": "Search radius in meters (default: 1000)"
+        }
+      },
+      "required": [
+        "query"
+      ]
+    },
+    "implementation": {
+      "type": "shell",
+      "command": "cd ~/.hal && python3 search_places.py {mode} {query} {lat} {lng} {radius}",
+      "timeout": 20
+    },
+    "enabled": true
+  },
+  {
+    "id": "pages",
+    "name": "pages",
+    "description": "Create, update, list, or delete shareable pages/documents. Returns a URL that can be sent to others. Supports HTML content (lists, tables, links, etc.).",
+    "parameters": {
+      "type": "object",
+      "properties": {
+        "action": {
+          "type": "string",
+          "enum": ["create", "update", "list", "delete"],
+          "description": "create=new page, update=edit existing, list=show user's pages, delete=remove page"
+        },
+        "title": {
+          "type": "string",
+          "description": "Page title"
+        },
+        "content": {
+          "type": "string",
+          "description": "Page content (HTML supported: ul, ol, table, h2, h3, a, strong, em, blockquote, img)"
+        },
+        "page_id": {
+          "type": "string",
+          "description": "Page ID (required for update/delete)"
+        },
+        "allowed_phones": {
+          "type": "string",
+          "description": "Comma-separated phone numbers who can view. Empty = public."
+        }
+      },
+      "required": ["action"]
+    },
+    "implementation": {
+      "type": "shell",
+      "command": "cd ~/.hal && python3 pages_tool.py {action} {title} {content} {page_id} {allowed_phones}",
+      "timeout": 15
+    },
+    "enabled": true
+  }
+]

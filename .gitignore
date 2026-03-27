@@ -1,0 +1,50 @@
+# macOS
+.DS_Store
+*.swp
+*~
+
+# Xcode
+build/
+DerivedData/
+*.xcuserdata/
+xcuserdata/
+*.xccheckout
+*.moved-aside
+*.hmap
+*.ipa
+*.dSYM.zip
+*.dSYM
+
+# Node.js
+node_modules/
+npm-debug.log*
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+*.egg
+venv/
+.venv/
+
+# Environment & credentials
+.env
+.env.local
+*.log
+tokens/
+keys/
+
+# Claude Code sessions
+.claude/sessions/
+.claude/settings.local.json
+
+# HAL runtime data
+.hal/conversations/
+.hal/identities/
+.hal/contacts/
+.hal/tokens/
+
+# Build artifacts
+*.app
+*.ipa
